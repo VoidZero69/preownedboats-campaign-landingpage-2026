@@ -1,0 +1,394 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <title>يخوت الخليج | بيع قاربك بأفضل قيمة في قطر</title>
+    <link rel="icon" type="image/png" href="assets/images/logo.png">
+    <link rel="apple-touch-icon" href="assets/images/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollToPlugin.min.js"></script>
+</head>
+<body>
+    <!-- Loader -->
+    <div class="loader">
+        <div class="loader-content">
+            <div class="loader-yacht">
+                <img src="assets/images/logo.png" alt="يخوت الخليج">
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">
+            <img src="assets/images/full-logo.png" alt="يخوت الخليج">
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="word highlight">الوجهةالأولى</span>
+                <span class="word">لبيع</span>
+                <span class="word">اليخوت</span>
+                <span class="word">في</span>
+                <span class="word">قطر</span>
+            </h1>
+            <p class="hero-subtitle">الطلب قوي حالياً ... هل قاربك معروض في المكان الصحيح؟</p>
+        </div>
+        <div class="hero-form-container">
+            <div class="hero-form-header">
+                <h3>احصل على تقييم مجاني لقاربك</h3>
+                <p>أكمل البيانات وسنتواصل معك خلال ٢٤ ساعة</p>
+            </div>
+            <form class="hero-lead-form" id="hero-form">
+                <input type="text" class="form-input" id="hero-name" placeholder="الاسم الكامل" required>
+                <div class="phone-input-wrapper">
+                    <div class="country-code-dropdown" id="country-code-dropdown">
+                        <input type="text" class="country-code-input" id="hero-country-code-input" value="🇶🇦 +974" readonly>
+                        <input type="hidden" id="hero-country-code" value="+974">
+                        <div class="country-code-list" id="country-code-list">
+                            <input type="text" class="country-search-input" id="country-search" placeholder="ابحث..." dir="ltr">
+                            <div class="country-options" id="country-options"></div>
+                        </div>
+                    </div>
+                    <input type="tel" class="phone-number-input" id="hero-phone" placeholder="رقم الهاتف" dir="ltr" required minlength="8">
+                </div>
+                <input type="text" class="form-input" id="hero-size" placeholder="حجم القارب (بالقدم)" required>
+                <select class="form-select" id="hero-boat-type" required>
+                    <option value="">نوع القارب</option>
+                    <option value="يخت أكبر من 100 قدم">يخت أكبر من 100 قدم</option>
+                    <option value="يخت أصغر من 100 قدم">يخت أصغر من 100 قدم</option>
+                    <option value="يخت رياضي (كروز)">يخت رياضي (كروز)</option>
+                    <option value="قارب شراعي">قارب شراعي</option>
+                    <option value="قارب صيد">قارب صيد</option>
+                    <option value="قارب رياضي">قارب رياضي</option>
+                    <option value="هاوس بوت">هاوس بوت</option>
+                    <option value="آخر">آخر</option>
+                </select>
+                <input type="text" class="form-input other-boat-input" id="hero-other-boat" placeholder="حدد نوع القارب" style="display: none;">
+                <select class="form-select" id="hero-owner-type" required>
+                    <option value="">ما الذي يصفك</option>
+                    <option value="مالك دائم">مالك دائم</option>
+                    <option value="تاجر أو وسيط">تاجر أو وسيط</option>
+                    <option value="صياد">صياد</option>
+                    <option value="هاوي">هاوي</option>
+                    <option value="قبطان">قبطان</option>
+                    <option value="مالك لأول مرة">مالك لأول مرة</option>
+                </select>
+                <button type="submit" class="hero-btn glow-effect">
+                    ابدأ بيع قاربك الآن
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                        <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/>
+                    </svg>
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Why Us Section -->
+    <section class="why-us" id="why-us">
+        <div class="section-header">
+            <span class="section-badge">مميزاتنا</span>
+            <h2 class="section-title">لماذا تبيع مع يخوت الخليج؟</h2>
+            <p class="section-subtitle">نقدم لك تجربة بيع استثنائية مع ضمان أفضل قيمة لقاربك</p>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card fade-in" style="background-image: url('assets/images/whyus/1.png');">
+                <div class="feature-card-overlay"></div>
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M18 11v2h4v-2h-4zm-2 6.61c.96.71 2.21 1.65 3.2 2.39.4-.53.8-1.07 1.2-1.6-.99-.74-2.24-1.68-3.2-2.4-.4.54-.8 1.08-1.2 1.61zM20.4 5.6c-.4-.53-.8-1.07-1.2-1.6-.99.74-2.24 1.68-3.2 2.4.4.53.8 1.07 1.2 1.6.96-.72 2.21-1.65 3.2-2.4zM4 9c-1.1 0-2 .9-2 2v2c0 1.1.9 2 2 2h1v4h2v-4h1l5 3V6L8 9H4zm11.5 3c0-1.33-.58-2.53-1.5-3.35v6.69c.92-.81 1.5-2.01 1.5-3.34z"/>
+                    </svg>
+                </div>
+                <h3 class="feature-title">تسويق ذكيّ</h3>
+            </div>
+            <div class="feature-card fade-in" style="background-image: url('assets/images/whyus/2.png');">
+                <div class="feature-card-overlay"></div>
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/>
+                    </svg>
+                </div>
+                <h3 class="feature-title">انتشار عالمي</h3>
+            </div>
+            <div class="feature-card fade-in" style="background-image: url('assets/images/whyus/3.png');">
+                <div class="feature-card-overlay"></div>
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M9 12c1.93 0 3.5-1.57 3.5-3.5S10.93 5 9 5 5.5 6.57 5.5 8.5 7.07 12 9 12zm0-5c.83 0 1.5.67 1.5 1.5S9.83 10 9 10s-1.5-.67-1.5-1.5S8.17 7 9 7zm.05 10H4.77c.99-.5 2.7-1 4.23-1 .11 0 .23.01.34.01.34-.73.93-1.33 1.64-1.81-.73-.13-1.42-.2-1.98-.2-2.34 0-7 1.17-7 3.5V19h7v-1.5c0-.17.02-.34.05-.5zm7.45-2.5c-1.84 0-5.5 1.01-5.5 3V19h11v-1.5c0-1.99-3.66-3-5.5-3zm1.21-1.82c.76-.43 1.29-1.24 1.29-2.18C19 9.12 17.88 8 16.5 8S14 9.12 14 10.5c0 .94.53 1.75 1.29 2.18.36.2.77.32 1.21.32s.85-.12 1.21-.32z"/>
+                    </svg>
+                </div>
+                <h3 class="feature-title">مشترون جادون</h3>
+            </div>
+            <div class="feature-card fade-in" style="background-image: url('assets/images/whyus/4.png');">
+                <div class="feature-card-overlay"></div>
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                    </svg>
+                </div>
+                <h3 class="feature-title">صفقات ناجحة</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- Steps Section -->
+    <section class="steps-section" id="steps">
+        <div class="section-header">
+            <span class="section-badge">كيف يعمل</span>
+            <h2 class="section-title">أربع خطوات بسيطة لبيع قاربك</h2>
+            <p class="section-subtitle">عملية سهلة وسريعة من التقديم إلى استلام المبلغ</p>
+        </div>
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-content slide-in-right">
+                    <div class="timeline-icon">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-2 10h-4v4h-2v-4H7v-2h4V7h2v4h4v2z"/>
+                        </svg>
+                    </div>
+                    <h3 class="timeline-title">تقديم الطلب</h3>
+                    <p class="timeline-text">أرسل تفاصيل قاربك من خلال النموذج البسيط وسنتواصل معك خلال ٢٤ ساعة</p>
+                </div>
+                <div class="timeline-number">١</div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-content slide-in-left">
+                    <div class="timeline-icon">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M19.35 10.04C18.67 6.59 15.64 4 12 4 9.11 4 6.6 5.64 5.35 8.04 2.34 8.36 0 10.91 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96zM14 13v4h-4v-4H7l5-5 5 5h-3z"/>
+                        </svg>
+                    </div>
+                    <h3 class="timeline-title">التقييم والمعاينة</h3>
+                    <p class="timeline-text">يقوم خبراؤنا بمعاينة قاربك وتقديم عرض سعر عادل ومنافس</p>
+                </div>
+                <div class="timeline-number">٢</div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-content slide-in-right">
+                    <div class="timeline-icon">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M18 11v2h4v-2h-4zm-2 6.61c.96.71 2.21 1.65 3.2 2.39.4-.53.8-1.07 1.2-1.6-.99-.74-2.24-1.68-3.2-2.4-.4.54-.8 1.08-1.2 1.61zM20.4 5.6c-.4-.53-.8-1.07-1.2-1.6-.99.74-2.24 1.68-3.2 2.4.4.53.8 1.07 1.2 1.6.96-.72 2.21-1.65 3.2-2.4zM4 9c-1.1 0-2 .9-2 2v2c0 1.1.9 2 2 2h1v4h2v-4h1l5 3V6L8 9H4zm11.5 3c0-1.33-.58-2.53-1.5-3.35v6.69c.92-.81 1.5-2.01 1.5-3.34z"/>
+                        </svg>
+                    </div>
+                    <h3 class="timeline-title">تسويق</h3>
+                    <p class="timeline-text">نعرض قاربك على شبكة واسعة من المشترين المحتملين محلياً وعالمياً</p>
+                </div>
+                <div class="timeline-number">٣</div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-content slide-in-left">
+                    <div class="timeline-icon">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M21 18v1c0 1.1-.9 2-2 2H5c-1.11 0-2-.9-2-2V5c0-1.1.89-2 2-2h14c1.1 0 2 .9 2 2v1h-9c-1.11 0-2 .9-2 2v8c0 1.1.89 2 2 2h9zm-9-2h10V8H12v8zm4-2.5c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5z"/>
+                        </svg>
+                    </div>
+                    <h3 class="timeline-title">إتمام الصفقة</h3>
+                    <p class="timeline-text">إغلاق رسمي وآمن للصفقة مع انتقال ملكية منظم وسلس وفق أعلى المعايير المهنية.</p>
+                </div>
+                <div class="timeline-number">٤</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section
+    <section class="testimonials" id="testimonials">
+        <div class="section-header">
+            <span class="section-badge">آراء العملاء</span>
+            <h2 class="section-title">ماذا يقول عملاؤنا</h2>
+            <p class="section-subtitle">تجارب حقيقية من أصحاب اليخوت الذين باعوا معنا</p>
+        </div>
+        <div class="testimonials-slider">
+            <div class="testimonial-card slide-in-right">
+                <span class="testimonial-quote">"</span>
+                <div class="testimonial-content">
+                    <p class="testimonial-text">تجربة استثنائية! حصلت على سعر أعلى من توقعاتي والفريق كان محترفاً جداً في كل مرحلة من مراحل البيع.</p>
+                </div>
+                <div class="testimonial-author">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="خالد المهندي" class="author-image">
+                    <div class="author-info">
+                        <h4>خالد المهندي</h4>
+                        <p>مالك يخت ٥٢ قدم</p>
+                        <div class="testimonial-rating">
+                            <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                            <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                            <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                            <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                            <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card fade-in">
+                <span class="testimonial-quote">"</span>
+                <div class="testimonial-content">
+                    <p class="testimonial-text">بعد محاولات عديدة لبيع قاربي، وجدت في يخوت الخليج الشريك المثالي. العملية كانت سلسة وسريعة جداً.</p>
+                </div>
+                <div class="testimonial-author">
+                    <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="محمد الكواري" class="author-image">
+                    <div class="author-info">
+                        <h4>محمد الكواري</h4>
+                        <p>مالك قارب صيد</p>
+                        <div class="testimonial-rating">
+                            <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                            <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                            <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                            <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                            <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card slide-in-left">
+                <span class="testimonial-quote">"</span>
+                <div class="testimonial-content">
+                    <p class="testimonial-text">الشفافية والمصداقية التي تعاملوا بها معي جعلتني أثق بهم تماماً. أنصح كل من يريد بيع يخته بالتواصل معهم.</p>
+                </div>
+                <div class="testimonial-author">
+                    <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="أحمد السليطي" class="author-image">
+                    <div class="author-info">
+                        <h4>أحمد السليطي</h4>
+                        <p>مالك يخت فاخر</p>
+                        <div class="testimonial-rating">
+                            <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                            <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                            <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                            <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                            <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- Value Section -->
+    <section class="value-section">
+        <div class="value-bg"></div>
+        <div class="value-content">
+            <h2 class="value-title fade-in">
+                قاربك يستحق <span class="highlight">منصة عالمية</span>
+                <br>ويخوت الخليج توفرها
+            </h2>
+            <p class="value-text fade-in">انضم إلى مئات مالكي اليخوت الذين وثقوا بنا لبيع قواربهم بأفضل الأسعار</p>
+            <div class="value-stats">
+                <div class="stat-item scale-in">
+                    <div class="stat-number" data-target="400">0</div>
+                    <div class="stat-label">يخت تم بيعه</div>
+                </div>
+                <div class="stat-item scale-in">
+                    <div class="stat-number" data-target="98">0</div>
+                    <div class="stat-label">% رضا العملاء</div>
+                </div>
+                <div class="stat-item scale-in">
+                    <div class="stat-number" data-target="13">0</div>
+                    <div class="stat-label">سنة خبرة</div>
+                </div>
+                <div class="stat-item scale-in">
+                    <div class="stat-number" data-target="40">0</div>
+                    <div class="stat-label">دولة نصل إليها</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section" id="cta">
+        <div class="cta-container">
+            <h2 class="cta-title fade-in">هل أنت مستعد لبيع قاربك؟</h2>
+            <p class="cta-subtitle fade-in">تواصل معنا الآن واحصل على أفضل قيمة لقاربك</p>
+            <div class="cta-buttons">
+                <a href="https://wa.me/97466310183?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%A7%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%AA%D9%88%D8%A7%D8%B5%D9%84%20%D9%85%D8%B9%D9%83%D9%85%20%D8%AD%D9%88%D9%84%20%D8%A5%D9%85%D9%83%D8%A7%D9%86%D9%8A%D8%A9%20%D8%A8%D9%8A%D8%B9%20%D9%8A%D8%AE%D8%AA%D9%8A%20%21" target="_blank" class="cta-btn cta-btn-primary scale-in">
+                    <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                    تواصل مع خبير مبيعات اليخوت
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div class="logo">
+                    <img src="assets/images/logo.png" alt="يخوت الخليج">
+                    <span class="logo-text">يخوت <span>الخليج</span></span>
+                </div>
+                <p>الوجهة الأولى لبيع وشراء اليخوت في قطر والخليج العربي. نقدم خدمات متكاملة لأصحاب القوارب واليخوت.</p>
+            </div>
+            <div class="footer-links">
+                <h4>روابط سريعة</h4>
+                <ul>
+                    <li><a href="#why-us">لماذا نحن</a></li>
+                    <li><a href="#steps">خطوات البيع</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>خدماتنا</h4>
+                <ul>
+                    <li><a href="#">شراء اليخوت</a></li>
+                    <li><a href="#">بيع اليخوت</a></li>
+                    <li><a href="#">تقييم مجاني</a></li>
+                    <li><a href="#">استشارات</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact footer-links">
+                <h4>تواصل معنا</h4>
+                <a href="https://maps.app.goo.gl/ABz5GW6cCM54JaXm8" target="_blank">
+                    <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                    ميناء الدوحة القديم، الدوحة، قطر
+                </a>
+                <a href="tel:+97444146643">
+                    <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+                    <span dir="ltr">+974 4414 6643</span>
+                </a>
+                <a href="mailto:mail@gulf-yachts.com">
+                    <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                    mail@gulf-yachts.com
+                </a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 يخوت الخليج. جميع الحقوق محفوظة.</p>
+            <div class="social-links">
+                <a href="#" aria-label="Instagram">
+                    <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                </a>
+                <a href="#" aria-label="Twitter">
+                    <svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                </a>
+                <a href="#" aria-label="LinkedIn">
+                    <svg viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                </a>
+                <a href="#" aria-label="WhatsApp">
+                    <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Sticky WhatsApp Button -->
+    <a href="https://wa.me/97466310183?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%A7%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%AA%D9%88%D8%A7%D8%B5%D9%84%20%D9%85%D8%B9%D9%83%D9%85%20%D8%AD%D9%88%D9%84%20%D8%A5%D9%85%D9%83%D8%A7%D9%86%D9%8A%D8%A9%20%D8%A8%D9%8A%D8%B9%20%D9%8A%D8%AE%D8%AA%D9%8A%20%21" target="_blank" class="sticky-whatsapp-btn">
+        <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+        </svg>
+        <span>تواصل الآن</span>
+    </a>
+
+    <script src="assets/javascript/main.js"></script>
+</body>
+</html>
